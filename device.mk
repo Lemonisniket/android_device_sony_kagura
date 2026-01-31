@@ -67,3 +67,5 @@ PRODUCT_COPY_FILES += \
 # Thermal Configuration
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/vendor/etc/thermanager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/thermanager.xml
+
+PRODUCT_VIRTUAL_AB_OTA := false
